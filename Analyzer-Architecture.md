@@ -7,6 +7,7 @@ The packet along with the information processed in one filter is passed to the n
 The link to hook and pipe is different with respect to the data it is supposed to analyze. Hooks for a particular filter are allowed to analyze only the header specified for the filter. Once the packet is passed to next filter through pipe, the same header should never be analyzed again.
 
 In short - hook link --> analyze same header
+
            pipe link --> analyze different header that hasn't been analyzed before.
 
 # Pub Sub
