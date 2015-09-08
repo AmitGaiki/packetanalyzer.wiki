@@ -11,3 +11,5 @@ In short - hook link --> analyze same header.
 
 # Pub Sub
 
+
+![diagram](http://imgur.com/qNVpFlp)
