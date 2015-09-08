@@ -14,5 +14,3 @@ Controller module is also a part of MVC architecture and glues the model with vi
 
 ## GUI
 GUI forms the view of the MVC. It is responsible for presenting the data available in JSON objects.
-
-![](file:///home/amit/Desktop/pipe_filter.jpg)
